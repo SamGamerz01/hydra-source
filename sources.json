@@ -1,7 +1,7 @@
 [
   {
-    "name": "Example Source",
-    "url": "https://hydra-public.vercel.app/api",
+    "name": "Hydra Test",
+    "url": "https://hydra-public.vercel.app",
     "type": "direct"
   }
 ]
