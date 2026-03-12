@@ -1,7 +1,7 @@
 [
   {
-    "name": "SteamRIP",
-    "url": "https://steamrip.com/api",
+    "name": "Example Source",
+    "url": "https://hydra-public.vercel.app/api",
     "type": "direct"
   }
 ]
